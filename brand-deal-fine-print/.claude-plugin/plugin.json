@@ -4,5 +4,7 @@
   "description": "Reads a brand deal before you sign it. Shows creators what they give, for how long, and when the money really arrives, finds clauses that work together against them, and drafts a polite reply to the brand.",
   "author": { "name": "Sandeep Kumar" },
   "license": "MIT",
+  "repository": "https://github.com/sandeepshekhar26/claude-plugins",
+  "privacyPolicyUrl": "https://github.com/sandeepshekhar26/claude-plugins/blob/main/PRIVACY.md",
   "keywords": ["creators", "influencer", "brand-deals", "contracts", "sponsorship"]
 }

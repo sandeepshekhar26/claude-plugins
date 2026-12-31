@@ -4,5 +4,7 @@
   "description": "Prepares your real error messages for a fresh reader who has never seen the code, then checks whether they could tell what broke and what to do. Finds the messages that would mislead someone at 3am, then rewrites and retests them.",
   "author": { "name": "Sandeep Kumar" },
   "license": "MIT",
+  "repository": "https://github.com/sandeepshekhar26/claude-plugins",
+  "privacyPolicyUrl": "https://github.com/sandeepshekhar26/claude-plugins/blob/main/PRIVACY.md",
   "keywords": ["error-messages", "logging", "on-call", "debugging", "code-review"]
 }

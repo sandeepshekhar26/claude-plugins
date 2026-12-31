@@ -18,4 +18,6 @@ In Claude Code:
 /plugin install brand-deal-fine-print --marketplace sandeepshekhar26/claude-plugins
 ```
 
+[Privacy](PRIVACY.md)
+
 MIT licensed.

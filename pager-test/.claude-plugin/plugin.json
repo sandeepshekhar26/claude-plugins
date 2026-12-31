@@ -1,0 +1,8 @@
+{
+  "name": "pager-test",
+  "version": "1.0.0",
+  "description": "Prepares your real error messages for a fresh reader who has never seen the code, then checks whether they could tell what broke and what to do. Finds the messages that would mislead someone at 3am, then rewrites and retests them.",
+  "author": { "name": "Sandeep Kumar" },
+  "license": "MIT",
+  "keywords": ["error-messages", "logging", "on-call", "debugging", "code-review"]
+}

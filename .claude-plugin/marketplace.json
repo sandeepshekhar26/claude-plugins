@@ -1,0 +1,9 @@
+{
+  "name": "sandystack",
+  "owner": { "name": "Sandeep Kumar" },
+  "description": "Plugins made of plain instructions, for developers and creators.",
+  "plugins": [
+    { "name": "pager-test", "source": "./pager-test", "description": "Prepares your real error messages for a fresh reader who has never seen the code, and finds the ones that would mislead someone at 3am." },
+    { "name": "fine-print", "source": "./fine-print", "description": "Reads a brand deal before you sign it and shows what you give, for how long, and when the money really arrives." }
+  ]
+}

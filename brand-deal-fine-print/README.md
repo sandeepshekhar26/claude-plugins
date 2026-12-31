@@ -1,4 +1,4 @@
-# fine-print
+# Brand deal fine print
 
 A brand deal rarely goes wrong because of one bad clause. It goes wrong because the fee is on page 1, the licence that never ends is on page 4, and the definition that blocks your next three deals is on page 7.
 
